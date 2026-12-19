@@ -7,7 +7,7 @@
 - **Remapped PEFT LoRA Adapter (HF):** [`pkaniska3000/normspec-4b-lora`](https://huggingface.co/pkaniska3000/normspec-4b-lora)
 - **Kaggle Model (Remapped LoRA, Apache-2.0):** [`kaniskapraba007/normspec-4b`](https://www.kaggle.com/models/kaniskapraba007/normspec-4b)
 - **Held-Out Evaluation Benchmark (TLP 5.0-safe):** [`pkaniska3000/normspec-rfc-eval`](https://huggingface.co/datasets/pkaniska3000/normspec-rfc-eval)
-- **GitHub Repository:** `https://github.com/<YOUR_GITHUB_HANDLE>/normspec-4b`
+- **GitHub Repository:** [`kaniska-praba007/normspec-4b`](https://github.com/kaniska-praba007/normspec-4b)
 
 ---
 

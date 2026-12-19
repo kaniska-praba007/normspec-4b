@@ -26,6 +26,7 @@ size_categories:
 - **Merged 4B Model:** [`pkaniska3000/normspec-4b`](https://huggingface.co/pkaniska3000/normspec-4b)
 - **Remapped LoRA Adapter (HF):** [`pkaniska3000/normspec-4b-lora`](https://huggingface.co/pkaniska3000/normspec-4b-lora)
 - **Kaggle Model (Remapped LoRA):** [`kaniskapraba007/normspec-4b`](https://www.kaggle.com/models/kaniskapraba007/normspec-4b)
+- **GitHub Repository:** [`kaniska-praba007/normspec-4b`](https://github.com/kaniska-praba007/normspec-4b)
 
 ---
 

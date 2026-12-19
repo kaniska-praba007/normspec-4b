@@ -29,7 +29,7 @@ On an LLM-annotated, human-audited (13 borderline rows) 120-paragraph held-out b
 - **Hugging Face LoRA Adapter (Remapped PEFT):** https://huggingface.co/pkaniska3000/normspec-4b-lora
 - **Hugging Face Eval Benchmark (TLP 5.0-safe):** https://huggingface.co/datasets/pkaniska3000/normspec-rfc-eval
 - **Kaggle Model (Remapped LoRA, Apache-2.0):** https://www.kaggle.com/models/kaniskapraba007/normspec-4b
-- **GitHub Repository:** `https://github.com/<YOUR_GITHUB_HANDLE>/normspec-4b`
+- **GitHub Repository:** https://github.com/kaniska-praba007/normspec-4b
 - **Adaption Visualize Dataset ID:** `d3150a05-16dd-4108-b9ae-559973af6347` *(paste your saved public Visualize Collection URL into the form if sharing externally)*
 
 ---
@@ -56,7 +56,7 @@ Open weights, live Adaption interface, remapped LoRA, Kaggle Model, and TLP 5.0-
 🔗 HF LoRA Adapter: https://huggingface.co/pkaniska3000/normspec-4b-lora
 🔗 Kaggle Model: https://www.kaggle.com/models/kaniskapraba007/normspec-4b
 🔗 Eval Benchmark: https://huggingface.co/datasets/pkaniska3000/normspec-rfc-eval
-🔗 Code & Scorer: https://github.com/<YOUR_GITHUB_HANDLE>/normspec-4b
+🔗 Code & Scorer: https://github.com/kaniska-praba007/normspec-4b
 
 #Adaption #HackCulture #OpenSourceAI #NLP #IETF #RFC #Qwen #MachineLearning
 ```

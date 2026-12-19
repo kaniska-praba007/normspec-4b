@@ -82,6 +82,7 @@ This repository provides the **clean, key-remapped PEFT LoRA adapter** (`r=16, l
 - **Merged Standalone Weights:** [`pkaniska3000/normspec-4b`](https://huggingface.co/pkaniska3000/normspec-4b)
 - **Kaggle Model Mirror (Remapped LoRA):** [`kaniskapraba007/normspec-4b`](https://www.kaggle.com/models/kaniskapraba007/normspec-4b)
 - **Held-Out Evaluation Benchmark:** [`pkaniska3000/normspec-rfc-eval`](https://huggingface.co/datasets/pkaniska3000/normspec-rfc-eval)
+- **GitHub Repository:** [`kaniska-praba007/normspec-4b`](https://github.com/kaniska-praba007/normspec-4b)
 
 ## Qwen3.5 VLM-Prefix Key Remapping Applied (`256 / 256` Tensors)
 
