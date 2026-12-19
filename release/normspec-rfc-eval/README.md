@@ -28,6 +28,10 @@ size_categories:
 - **Kaggle Model (Remapped LoRA):** [`kaniskapraba007/normspec-4b`](https://www.kaggle.com/models/kaniskapraba007/normspec-4b)
 - **GitHub Repository:** [`kaniska-praba007/normspec-4b`](https://github.com/kaniska-praba007/normspec-4b)
 
+![4-System Benchmark Results](https://raw.githubusercontent.com/kaniska-praba007/normspec-4b/main/docs/figures/headline_comparison.png)
+
+![Per-RFC Generalization and Hard Linguistic Slices](https://raw.githubusercontent.com/kaniska-praba007/normspec-4b/main/docs/figures/per_rfc_and_slices.png)
+
 ---
 
 ## TLP 5.0 Compliance & 1-Command Text Reconstruction

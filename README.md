@@ -13,6 +13,8 @@
 
 ## Executive Summary (Conservative, Verified Findings)
 
+![4-System Headline Comparison](https://raw.githubusercontent.com/kaniska-praba007/normspec-4b/main/docs/figures/headline_comparison.png)
+
 On an LLM-annotated, human-audited (13 borderline rows) **120-paragraph held-out set** across 4 disjoint RFCXML v3 families (**RFC 9000, 9110, 9421, 9449**; 2,000 paired bootstrap resamples, greedy decoding, **no** grammar-constrained decoding):
 
 1. **Significant lift over Stock `Qwen/Qwen3.5-4B` (Headline Base-Model Win):**
@@ -46,6 +48,8 @@ On an LLM-annotated, human-audited (13 borderline rows) **120-paragraph held-out
 
 ### Hard Linguistic Slices (Stripping Out `null == null` Inflation)
 
+![Unseen Protocol Generalization and Hard Linguistic Slices](https://raw.githubusercontent.com/kaniska-praba007/normspec-4b/main/docs/figures/per_rfc_and_slices.png)
+
 > *Small evaluation slices (`n=20` non-null condition clauses, `n=21` passive-actor clauses, `n=20` multi-clause paragraphs, `n=45` hard negatives, `n=4` boilerplate rows) carry wider uncertainty and should be read as **directional** alongside the 95% bootstrap CIs below.*
 
 | System | Cond Det P / R / F1 | Non-Null Cond Tok F1 (n=20) | Passive Actor Null Acc (n=21) | Active Actor Strict F1 (n=82) | Multi-Clause Para F1 (n=20) |
@@ -56,6 +60,8 @@ On an LLM-annotated, human-audited (13 borderline rows) **120-paragraph held-out
 | **NormSpec-4B (Ours)** | 56.7 / 85.0 / 68.0 | 85.0 | 52.4% (matched: 52.4%) | 92.7 | 95.7 |
 
 ### Paired Bootstrap Deltas (2,000 Resamples)
+
+![Paired Bootstrap 95% CI Forest Plot](https://raw.githubusercontent.com/kaniska-praba007/normspec-4b/main/docs/figures/paired_deltas_forest.png)
 
 | Metric | vs. Stock 4B (`Δ [95% CI]`) | vs. Regex Floor (`Δ [95% CI]`) | vs. Qwen3.5-397B (`Δ [95% CI]`) |
 |---|---:|---:|---:|
@@ -115,6 +121,15 @@ print(json.loads(tok.decode(out[0][inputs["input_ids"].shape[1]:], skip_special_
 ---
 
 ## Adaption Pipeline & Qwen3.5 LoRA Key-Remap Provenance
+
+```mermaid
+flowchart LR
+    A["RFCXML v3 Corpus (16 Train / 4 Eval Families, <20% TLP 5.0)"] --> B["8-Gram + Jaccard Decontamination (0 Overlaps)"]
+    B --> C["Adaption Blueprint + Responses API (deepseek-v4.1-flash-1017)"]
+    C --> D["Deterministic Span & Boundary Verifier (1,551 / 1,556 = 99.68%)"]
+    D --> E["Adaption Visualize Audit + AutoScientist LoRA (Qwen3.5-4B)"]
+    E --> F["256/256 VLM-Prefix Key Remap + 20/20 Merge Parity -> NormSpec-4B"]
+```
 
 - **Corpus (`scripts/01_fetch_rfcxml.py`):** 16 disjoint IETF Standards Track RFCXML v3 families (`>= 8651`: `8994, 8995, 9051, 9132, 9420, 9483, 9559, 9580, 9625, 9692, 9711, 9788, 9810, 10002, 10020, 10021`), `< 20%` paragraph and character share per RFC, strictly decontaminated (`0` shared 8-grams, `0` Jaccard collisions) against the 4 held-out eval RFCs (`9000, 9110, 9421, 9449`).
 - **Synthetic Teacher + Deterministic Verifier (`scripts/02_verify_labels.py`, `scripts/03_generate_train.py`):** Generated via Adaption Responses API using `deepseek-v4.1-flash-1017` (strictly isolated from Qwen evaluation models) guided by `docs/BLUEPRINT.md`, filtered by a deterministic extractive substring + action-boundary verifier (`1,551 / 1,556 = 99.68%` verified; `31.01%` empty-array `[]` hard negatives; `1,452` clauses across 10 modalities).

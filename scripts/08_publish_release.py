@@ -161,6 +161,9 @@ def build_release_dirs() -> None:
     shutil.copy2(ROOT / "eval" / "RESULTS.md", e_dir / "RESULTS.md")
     shutil.copy2(ROOT / "eval" / "ERROR_TAXONOMY.md", e_dir / "ERROR_TAXONOMY.md")
     shutil.copy2(ROOT / "eval" / "IAA.md", e_dir / "IAA.md")
+    fig_src = ROOT / "docs" / "figures"
+    if fig_src.exists():
+        shutil.copytree(fig_src, e_dir / "figures", dirs_exist_ok=True)
 
     # Smoke-test fetch_eval_text.py hydration against cached raw_xml
     spec = importlib.util.spec_from_file_location("fetch_eval", e_dir / "fetch_eval_text.py")
