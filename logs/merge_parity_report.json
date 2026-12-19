@@ -1,0 +1,16 @@
+{
+  "base_model": "Qwen/Qwen3.5-4B",
+  "lora_b_tensors_loaded": 128,
+  "weight_diffs": {
+    "model.layers.0.mlp.down_proj.weight": {
+      "max_abs_diff": 7.62939453125e-05,
+      "l2_diff": 0.06182873994112015
+    },
+    "model.layers.9.mlp.up_proj.weight": {
+      "max_abs_diff": 0.00016355514526367188,
+      "l2_diff": 0.11937106400728226
+    }
+  },
+  "parity_exact_matches": 20,
+  "parity_total": 20
+}

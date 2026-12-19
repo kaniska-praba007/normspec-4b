@@ -1,0 +1,152 @@
+[
+  {
+    "kind": "adapt_estimate_only",
+    "timestamp": "2026-12-19T06:44:40.527342+00:00",
+    "dataset_id": "e60d583c-b9a1-4504-af1e-29885a8336d2",
+    "idempotency_key": "normspec-pilot-estimate-1",
+    "job_id": null,
+    "payload": {
+      "dataset_id": "e60d583c-b9a1-4504-af1e-29885a8336d2",
+      "column_mapping": {
+        "prompt": "prompt"
+      },
+      "recipe_specification": {
+        "recipes": {
+          "prompt_rephrase": false,
+          "deduplication": false,
+          "reasoning_traces": false
+        }
+      },
+      "brand_controls": {
+        "length": "minimal",
+        "blueprint": "<docs/BLUEPRINT.md, 4697 chars>"
+      },
+      "training_type": "instruction_dataset",
+      "estimate": true,
+      "job_specification": {
+        "idempotency_key": "normspec-pilot-estimate-1"
+      }
+    }
+  },
+  {
+    "kind": "train_responses_generation_and_upload",
+    "timestamp": "2026-12-19T07:22:24.307060+00:00",
+    "completed_at": "2026-12-19T08:41:57.932134+00:00",
+    "idempotency_key": "normspec-train-responses-deepseek-v4.1-flash-1017-v1",
+    "teacher_model": "deepseek-v4.1-flash-1017",
+    "dataset_id": "d3150a05-16dd-4108-b9ae-559973af6347",
+    "n_verified_rows": 1551,
+    "empty_array_pct": 31.01,
+    "tokens": {
+      "pass1_input": 1882715,
+      "pass1_output": 1213153,
+      "pass2_input": 35051,
+      "pass2_output": 90842,
+      "total_input": 1917766,
+      "total_output": 1303995,
+      "total": 3221761
+    }
+  },
+  {
+    "kind": "passthrough_dataset_upload",
+    "timestamp": "2026-12-19T08:52:07.541332+00:00",
+    "dataset_id": "09e08db4-1867-4187-afe9-024fbb5d3779",
+    "source_file": "C:\\dev\\normspec-4b\\data\\processed\\train_autoscientist.jsonl",
+    "processing_mode": "raw",
+    "column_mapping": {
+      "prompt": "prompt",
+      "completion": "completion"
+    },
+    "original_visualize_dataset_id": "d3150a05-16dd-4108-b9ae-559973af6347"
+  },
+  {
+    "kind": "autoscientist_launch",
+    "timestamp": "2026-12-19T08:52:07.841225+00:00",
+    "run_id": "a8ec5bd9-16fb-4a8c-ad71-25d03dc71791",
+    "idempotency_key": "normspec-run-1",
+    "payload": {
+      "dataset_id": "09e08db4-1867-4187-afe9-024fbb5d3779",
+      "model": "Qwen/Qwen3.5-4B",
+      "training_method": "instruction",
+      "max_iterations": 3,
+      "augmentation_domain_rows": 0,
+      "augmentation_general_rows": 0,
+      "idempotency_key": "normspec-run-1"
+    },
+    "initial_response": {
+      "id": "a8ec5bd9-16fb-4a8c-ad71-25d03dc71791",
+      "dataset_id": "09e08db4-1867-4187-afe9-024fbb5d3779",
+      "model": "Qwen/Qwen3.5-4B",
+      "status": "running",
+      "created_at": "2026-12-19 08:52:08.538000+00:00",
+      "completed_at": null,
+      "iterations_completed": 0.0,
+      "max_iterations": 3.0,
+      "target_win_rate": 0.7,
+      "best_win_rate": null,
+      "training_method": "instruction",
+      "alignment_dpo_fraction": null,
+      "best_hyperparams": null,
+      "column_mapping": null,
+      "warm_start": null,
+      "download_available": false,
+      "error": null,
+      "score_metric": "win_rate",
+      "best_accuracy": null
+    }
+  },
+  {
+    "kind": "autoscientist_terminal",
+    "timestamp": "2026-12-19T09:12:32.317689+00:00",
+    "run_id": "a8ec5bd9-16fb-4a8c-ad71-25d03dc71791",
+    "status": "succeeded",
+    "final_response": {
+      "id": "a8ec5bd9-16fb-4a8c-ad71-25d03dc71791",
+      "dataset_id": "09e08db4-1867-4187-afe9-024fbb5d3779",
+      "model": "Qwen/Qwen3.5-4B",
+      "status": "succeeded",
+      "created_at": "2026-12-19 08:52:08.538000+00:00",
+      "completed_at": "2026-12-19 09:11:57.793000+00:00",
+      "iterations_completed": 1.0,
+      "max_iterations": 3.0,
+      "target_win_rate": 0.7,
+      "best_win_rate": 0.7373,
+      "training_method": "instruction",
+      "alignment_dpo_fraction": null,
+      "best_hyperparams": {
+        "training_type": "lora",
+        "n_epochs": 1.0,
+        "learning_rate": 5e-05,
+        "batch_size": "max",
+        "lora_r": 16.0,
+        "lora_alpha": 32.0,
+        "lora_dropout": 0.0,
+        "lora_trainable_modules": "k_proj,up_proj,o_proj,q_proj,down_proj,v_proj,gate_proj",
+        "lr_scheduler_type": "cosine",
+        "min_lr_ratio": 0.1,
+        "scheduler_num_cycles": 0.5,
+        "warmup_ratio": 0.03,
+        "max_grad_norm": 1.0,
+        "weight_decay": 0.0,
+        "train_on_inputs": false,
+        "dpo_beta": null,
+        "dpo_normalize_logratios_by_length": null,
+        "rpo_alpha": null,
+        "simpo_gamma": null
+      },
+      "column_mapping": null,
+      "warm_start": null,
+      "download_available": true,
+      "error": null,
+      "score_metric": "win_rate",
+      "best_accuracy": null
+    }
+  },
+  {
+    "kind": "autoscientist_download",
+    "timestamp": "2026-12-19T09:12:50.097880+00:00",
+    "run_id": "a8ec5bd9-16fb-4a8c-ad71-25d03dc71791",
+    "path": "C:\\dev\\normspec-4b\\artifacts\\best-checkpoint.tgz",
+    "size_mb": 77.92
+  }
+]

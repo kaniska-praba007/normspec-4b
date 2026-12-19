@@ -1,0 +1,10 @@
+Extract all RFC 2119/8174 normative requirements expressed with UPPERCASE keywords (MUST, MUST NOT, REQUIRED, SHALL, SHALL NOT, SHOULD, SHOULD NOT, RECOMMENDED, NOT RECOMMENDED, MAY, OPTIONAL) from the IETF RFC paragraph below.
+Output ONLY a raw JSON array (no markdown fences, no commentary). Output [] if there are no uppercase normative requirements (abstain on lowercase must/should/may, BCP 14 boilerplate, examples, and descriptive prose).
+Emit one object per distinct normative clause with exact keys: quote, modality, actor, condition, action.
+Rules:
+- Prefer two-word modalities (MUST NOT, SHALL NOT, SHOULD NOT, NOT RECOMMENDED) over single-word forms.
+- quote: shortest contiguous verbatim clause containing the keyword, actor (if stated), action, and in-clause condition (no trailing period).
+- actor: verbatim subject noun phrase, or null if passive/omitted.
+- condition: verbatim triggering clause/phrase (may be from another sentence in the paragraph), or null if unconditional.
+- action: verbatim verb phrase starting IMMEDIATELY AFTER the modality keyword (do not include the modality keyword).
+- Every non-null span must be an exact verbatim substring of the paragraph.

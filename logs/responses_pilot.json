@@ -1,0 +1,687 @@
+{
+  "timestamp": "2026-12-19T07:18:21.348536+00:00",
+  "n_rows": 20,
+  "models": {
+    "glm-5.3-flash": {
+      "passed": 17,
+      "total": 20,
+      "pass_rate_pct": 85.0,
+      "fences_repaired": 0,
+      "input_tokens": 23483,
+      "output_tokens": 17779,
+      "total_tokens": 41262,
+      "elapsed_s": 37.65,
+      "error_counts": {
+        "invalid_json": 3
+      },
+      "rows": [
+        {
+          "idx": 0,
+          "rfc_number": 9580,
+          "pn": "section-9.2-6",
+          "bucket": "normative_candidate",
+          "ok": true,
+          "errors": [],
+          "repairs": [],
+          "n_objects": 2,
+          "output": "[{\"quote\":\"Implementations MAY implement these variants for compatibility with existing version 4 key material and signatures\",\"modality\":\"MAY\",\"actor\":\"Implementations\",\"condition\":null,\"action\":\"implement these variants for compatibility with existing version 4 key material and signatures\"},{\"quote\":\"Implementations MUST NOT accept or generate version 6 key material using the deprecated OIDs\",\"modality\":\"MUST NOT\",\"actor\":\"Implementations\",\"condition\":null,\"action\":\"accept or generate version 6 key material using the deprecated OIDs\"}]",
+          "usage": {
+            "input_tokens": 1178,
+            "output_tokens": 413,
+            "total_tokens": 1591
+          }
+        },
+        {
+          "idx": 1,
+          "rfc_number": 8995,
+          "pn": "section-2.8-2",
+          "bucket": "normative_candidate",
+          "ok": false,
+          "errors": [
+            "invalid_json: Expecting value"
+          ],
+          "repairs": [],
+          "n_objects": 0,
+          "output": "",
+          "usage": {
+            "input_tokens": 1142,
+            "output_tokens": 2048,
+            "total_tokens": 3190
+          }
+        },
+        {
+          "idx": 2,
+          "rfc_number": 9625,
+          "pn": "section-3.2.5.1-7",
+          "bucket": "normative_candidate",
+          "ok": true,
+          "errors": [],
+          "repairs": [],
+          "n_objects": 1,
+          "output": "[{\"quote\":\"Each of these IMET routes MUST carry the SBD-RT, as well as the RT for the BD to which it belongs\",\"modality\":\"MUST\",\"actor\":\"Each of these IMET routes\",\"condition\":null,\"action\":\"carry the SBD-RT, as well as the RT for the BD to which it belongs\"}]",
+          "usage": {
+            "input_tokens": 1185,
+            "output_tokens": 634,
+            "total_tokens": 1819
+          }
+        },
+        {
+          "idx": 3,
+          "rfc_number": 10002,
+          "pn": "section-6.7-17.5.1",
+          "bucket": "normative_candidate",
+          "ok": true,
+          "errors": [],
+          "repairs": [],
+          "n_objects": 3,
+          "output": "[{\"quote\":\"If the values do not match, the server MUST NOT issue the certificate\",\"modality\":\"MUST NOT\",\"actor\":\"the server\",\"condition\":\"If the values do not match\",\"action\":\"issue the certificate\"},{\"quote\":\"The server MAY reissue a new challenge\",\"modality\":\"MAY\",\"actor\":\"The server\",\"condition\":null,\"action\":\"reissue a new challenge\"},{\"quote\":\"The server MAY reissue a new challenge or MAY fail the request altogether\",\"modality\":\"MAY\",\"actor\":\"The server\",\"condition\":null,\"action\":\"fail the request altogether\"}]",
+          "usage": {
+            "input_tokens": 1175,
+            "output_tokens": 1344,
+            "total_tokens": 2519
+          }
+        },
+        {
+          "idx": 4,
+          "rfc_number": 9692,
+          "pn": "section-6.9.4-3",
+          "bucket": "normative_candidate",
+          "ok": false,
+          "errors": [
+            "invalid_json: Expecting value"
+          ],
+          "repairs": [],
+          "n_objects": 0,
+          "output": "",
+          "usage": {
+            "input_tokens": 1197,
+            "output_tokens": 2048,
+            "total_tokens": 3245
+          }
+        },
+        {
+          "idx": 5,
+          "rfc_number": 8995,
+          "pn": "section-5.4-3",
+          "bucket": "normative_candidate",
+          "ok": true,
+          "errors": [],
+          "repairs": [],
+          "n_objects": 2,
+          "output": "[{\"quote\":\"the MASA and the registrars SHOULD be prepared to support TLS Client Certificate authentication and/or HTTP Basic, Digest, or Salted Challenge Response Authentication Mechanism (SCRAM) authentication\",\"modality\":\"SHOULD\",\"actor\":\"the MASA and the registrars\",\"condition\":null,\"action\":\"be prepared to support TLS Client Certificate authentication and/or HTTP Basic, Digest, or Salted Challenge Response Authentication Mechanism (SCRAM) authentication\"},{\"quote\":\"This connection MAY also have no client authentication at all\",\"modality\":\"MAY\",\"actor\":\"This connection\",\"condition\":null,\"action\":\"also have no client authentication at all\"}]",
+          "usage": {
+            "input_tokens": 1170,
+            "output_tokens": 977,
+            "total_tokens": 2147
+          }
+        },
+        {
+          "idx": 6,
+          "rfc_number": 9788,
+          "pn": "section-7.1-4",
+          "bucket": "normative_candidate",
+          "ok": true,
+          "errors": [],
+          "repairs": [],
+          "n_objects": 1,
+          "output": "[{\"quote\":\"An MUA rendering a message with Header Protection that contains any of these Header Fields in the Outer Header Section and that has reason to believe the message arrived through a mailing list MAY decide to render them to the user (explicitly or implicitly) even though they are not protected\",\"modality\":\"MAY\",\"actor\":\"An MUA rendering a message with Header Protection that contains any of these Header Fields in the Outer Header Section and that has reason to believe the message arrived through a mailing list\",\"condition\":null,\"action\":\"decide to render them to the user (explicitly or implicitly) even though they are not protected\"}]",
+          "usage": {
+            "input_tokens": 1177,
+            "output_tokens": 1022,
+            "total_tokens": 2199
+          }
+        },
+        {
+          "idx": 7,
+          "rfc_number": 9580,
+          "pn": "section-4.2.1.4-3",
+          "bucket": "normative_candidate",
+          "ok": true,
+          "errors": [],
+          "repairs": [],
+          "n_objects": 1,
+          "output": "[{\"quote\":\"The last length header in the packet MUST NOT be a Partial Body Length header\",\"modality\":\"MUST NOT\",\"actor\":\"The last length header in the packet\",\"condition\":null,\"action\":\"be a Partial Body Length header\"}]",
+          "usage": {
+            "input_tokens": 1202,
+            "output_tokens": 393,
+            "total_tokens": 1595
+          }
+        },
+        {
+          "idx": 8,
+          "rfc_number": 9711,
+          "pn": "section-4.2.14-3",
+          "bucket": "normative_candidate",
+          "ok": true,
+          "errors": [],
+          "repairs": [],
+          "n_objects": 2,
+          "output": "[{\"quote\":\"This claim MAY contain more than one DLOA\",\"modality\":\"MAY\",\"actor\":\"This claim\",\"condition\":null,\"action\":\"contain more than one DLOA\"},{\"quote\":\"If multiple DLOAs are present, verifiers MUST NOT issue this claim unless the entity has received all of the certifications\",\"modality\":\"MUST NOT\",\"actor\":\"verifiers\",\"condition\":\"If multiple DLOAs are present\",\"action\":\"issue this claim unless the entity has received all of the certifications\"}]",
+          "usage": {
+            "input_tokens": 1156,
+            "output_tokens": 1982,
+            "total_tokens": 3138
+          }
+        },
+        {
+          "idx": 9,
+          "rfc_number": 9625,
+          "pn": "section-5.2-3",
+          "bucket": "normative_candidate",
+          "ok": true,
+          "errors": [],
+          "repairs": [],
+          "n_objects": 1,
+          "output": "[{\"quote\":\"To support OISM/non-OISM interworking, an OISM PE-R MUST originate, for each of its BDs, both an IMET route and an (C-*,C-*) S-PMSI A-D route\",\"modality\":\"MUST\",\"actor\":\"an OISM PE-R\",\"condition\":\"To support OISM/non-OISM interworking\",\"action\":\"originate, for each of its BDs, both an IMET route and an (C-*,C-*) S-PMSI A-D route\"}]",
+          "usage": {
+            "input_tokens": 1197,
+            "output_tokens": 1550,
+            "total_tokens": 2747
+          }
+        },
+        {
+          "idx": 10,
+          "rfc_number": 10021,
+          "pn": "section-2.5.2.2-1",
+          "bucket": "normative_candidate",
+          "ok": true,
+          "errors": [],
+          "repairs": [],
+          "n_objects": 1,
+          "output": "[{\"quote\":\"implementations MUST abort if the y-coordinate of the peer endpoint's Ed448 public key is 1 or -1 (mod p)\",\"modality\":\"MUST\",\"actor\":\"implementations\",\"condition\":\"if the y-coordinate of the peer endpoint's Ed448 public key is 1 or -1 (mod p)\",\"action\":\"abort\"}]",
+          "usage": {
+            "input_tokens": 1252,
+            "output_tokens": 730,
+            "total_tokens": 1982
+          }
+        },
+        {
+          "idx": 11,
+          "rfc_number": 9051,
+          "pn": "section-6.3.9.1-2.4.2",
+          "bucket": "normative_candidate",
+          "ok": true,
+          "errors": [],
+          "repairs": [],
+          "n_objects": 1,
+          "output": "[{\"quote\":\"The \\\"\\\\Remote\\\" attribute MUST be accurately computed when the REMOTE option is specified\",\"modality\":\"MUST\",\"actor\":null,\"condition\":\"when the REMOTE option is specified\",\"action\":\"be accurately computed\"}]",
+          "usage": {
+            "input_tokens": 1150,
+            "output_tokens": 1142,
+            "total_tokens": 2292
+          }
+        },
+        {
+          "idx": 12,
+          "rfc_number": 9788,
+          "pn": "section-4.11-1",
+          "bucket": "normative_candidate",
+          "ok": false,
+          "errors": [
+            "invalid_json: Expecting value"
+          ],
+          "repairs": [],
+          "n_objects": 0,
+          "output": "",
+          "usage": {
+            "input_tokens": 1216,
+            "output_tokens": 2048,
+            "total_tokens": 3264
+          }
+        },
+        {
+          "idx": 13,
+          "rfc_number": 8995,
+          "pn": "section-4.3-13",
+          "bucket": "normative_candidate",
+          "ok": true,
+          "errors": [],
+          "repairs": [],
+          "n_objects": 1,
+          "output": "[{\"quote\":\"Registrars MUST support the ANI TLS Circuit Proxy and therefore BRSKI across HTTPS/TLS native across the ACP\",\"modality\":\"MUST\",\"actor\":\"Registrars\",\"condition\":null,\"action\":\"support the ANI TLS Circuit Proxy and therefore BRSKI across HTTPS/TLS native across the ACP\"}]",
+          "usage": {
+            "input_tokens": 1141,
+            "output_tokens": 423,
+            "total_tokens": 1564
+          }
+        },
+        {
+          "idx": 14,
+          "rfc_number": 9051,
+          "pn": "section-7.1-4.30.1",
+          "bucket": "lowercase_trap",
+          "ok": true,
+          "errors": [],
+          "repairs": [],
+          "n_objects": 0,
+          "output": "[]",
+          "usage": {
+            "input_tokens": 1145,
+            "output_tokens": 182,
+            "total_tokens": 1327
+          }
+        },
+        {
+          "idx": 15,
+          "rfc_number": 8995,
+          "pn": "section-11.6.2.1-4",
+          "bucket": "lowercase_trap",
+          "ok": true,
+          "errors": [],
+          "repairs": [],
+          "n_objects": 0,
+          "output": "[]",
+          "usage": {
+            "input_tokens": 1223,
+            "output_tokens": 322,
+            "total_tokens": 1545
+          }
+        },
+        {
+          "idx": 16,
+          "rfc_number": 10002,
+          "pn": "section-2.1-2.24.2.3.1",
+          "bucket": "lowercase_trap",
+          "ok": true,
+          "errors": [],
+          "repairs": [],
+          "n_objects": 0,
+          "output": "[]",
+          "usage": {
+            "input_tokens": 1139,
+            "output_tokens": 118,
+            "total_tokens": 1257
+          }
+        },
+        {
+          "idx": 17,
+          "rfc_number": 9810,
+          "pn": "section-4.4.2.3-3.2.1",
+          "bucket": "other_non_normative",
+          "ok": true,
+          "errors": [],
+          "repairs": [],
+          "n_objects": 0,
+          "output": "[]",
+          "usage": {
+            "input_tokens": 1150,
+            "output_tokens": 257,
+            "total_tokens": 1407
+          }
+        },
+        {
+          "idx": 18,
+          "rfc_number": 10002,
+          "pn": "section-6.1.2-6.2.1",
+          "bucket": "other_non_normative",
+          "ok": true,
+          "errors": [],
+          "repairs": [],
+          "n_objects": 0,
+          "output": "[]",
+          "usage": {
+            "input_tokens": 1156,
+            "output_tokens": 91,
+            "total_tokens": 1247
+          }
+        },
+        {
+          "idx": 19,
+          "rfc_number": 8994,
+          "pn": "section-6.11.2-1",
+          "bucket": "other_non_normative",
+          "ok": true,
+          "errors": [],
+          "repairs": [],
+          "n_objects": 0,
+          "output": "[]",
+          "usage": {
+            "input_tokens": 1132,
+            "output_tokens": 55,
+            "total_tokens": 1187
+          }
+        }
+      ]
+    },
+    "deepseek-v4.1-flash-1017": {
+      "passed": 18,
+      "total": 20,
+      "pass_rate_pct": 90.0,
+      "fences_repaired": 0,
+      "input_tokens": 24308,
+      "output_tokens": 13265,
+      "total_tokens": 37573,
+      "elapsed_s": 129.51,
+      "error_counts": {
+        "invalid_json": 2
+      },
+      "rows": [
+        {
+          "idx": 0,
+          "rfc_number": 9580,
+          "pn": "section-9.2-6",
+          "bucket": "normative_candidate",
+          "ok": true,
+          "errors": [],
+          "repairs": [],
+          "n_objects": 2,
+          "output": "[{\"quote\":\"Implementations MAY implement these variants for compatibility with existing version 4 key material and signatures\",\"modality\":\"MAY\",\"actor\":\"Implementations\",\"condition\":null,\"action\":\"implement these variants for compatibility with existing version 4 key material and signatures\"},{\"quote\":\"Implementations MUST NOT accept or generate version 6 key material using the deprecated OIDs\",\"modality\":\"MUST NOT\",\"actor\":\"Implementations\",\"condition\":null,\"action\":\"accept or generate version 6 key material using the deprecated OIDs\"}]",
+          "usage": {
+            "input_tokens": 1222,
+            "output_tokens": 341,
+            "total_tokens": 1563
+          }
+        },
+        {
+          "idx": 1,
+          "rfc_number": 8995,
+          "pn": "section-2.8-2",
+          "bucket": "normative_candidate",
+          "ok": false,
+          "errors": [
+            "invalid_json: Expecting value"
+          ],
+          "repairs": [],
+          "n_objects": 0,
+          "output": "",
+          "usage": {
+            "input_tokens": 1184,
+            "output_tokens": 2048,
+            "total_tokens": 3232
+          }
+        },
+        {
+          "idx": 2,
+          "rfc_number": 9625,
+          "pn": "section-3.2.5.1-7",
+          "bucket": "normative_candidate",
+          "ok": true,
+          "errors": [],
+          "repairs": [],
+          "n_objects": 1,
+          "output": "[{\"quote\":\"Each of these IMET routes MUST carry the SBD-RT, as well as the RT for the BD to which it belongs\",\"modality\":\"MUST\",\"actor\":\"Each of these IMET routes\",\"condition\":null,\"action\":\"carry the SBD-RT, as well as the RT for the BD to which it belongs\"}]",
+          "usage": {
+            "input_tokens": 1225,
+            "output_tokens": 427,
+            "total_tokens": 1652
+          }
+        },
+        {
+          "idx": 3,
+          "rfc_number": 10002,
+          "pn": "section-6.7-17.5.1",
+          "bucket": "normative_candidate",
+          "ok": true,
+          "errors": [],
+          "repairs": [],
+          "n_objects": 3,
+          "output": "[{\"quote\":\"If the values do not match, the server MUST NOT issue the certificate\",\"modality\":\"MUST NOT\",\"actor\":\"the server\",\"condition\":\"If the values do not match\",\"action\":\"issue the certificate\"},{\"quote\":\"The server MAY reissue a new challenge\",\"modality\":\"MAY\",\"actor\":\"The server\",\"condition\":null,\"action\":\"reissue a new challenge\"},{\"quote\":\"The server MAY reissue a new challenge or MAY fail the request altogether\",\"modality\":\"MAY\",\"actor\":\"The server\",\"condition\":null,\"action\":\"fail the request altogether\"}]",
+          "usage": {
+            "input_tokens": 1216,
+            "output_tokens": 618,
+            "total_tokens": 1834
+          }
+        },
+        {
+          "idx": 4,
+          "rfc_number": 9692,
+          "pn": "section-6.9.4-3",
+          "bucket": "normative_candidate",
+          "ok": false,
+          "errors": [
+            "invalid_json: Expecting value"
+          ],
+          "repairs": [],
+          "n_objects": 0,
+          "output": "",
+          "usage": {
+            "input_tokens": 1238,
+            "output_tokens": 2048,
+            "total_tokens": 3286
+          }
+        },
+        {
+          "idx": 5,
+          "rfc_number": 8995,
+          "pn": "section-5.4-3",
+          "bucket": "normative_candidate",
+          "ok": true,
+          "errors": [],
+          "repairs": [],
+          "n_objects": 2,
+          "output": "[{\"quote\":\"the MASA and the registrars SHOULD be prepared to support TLS Client Certificate authentication and/or HTTP Basic, Digest, or Salted Challenge Response Authentication Mechanism (SCRAM) authentication\",\"modality\":\"SHOULD\",\"actor\":\"the MASA and the registrars\",\"condition\":null,\"action\":\"be prepared to support TLS Client Certificate authentication and/or HTTP Basic, Digest, or Salted Challenge Response Authentication Mechanism (SCRAM) authentication\"},{\"quote\":\"This connection MAY also have no client authentication at all\",\"modality\":\"MAY\",\"actor\":\"This connection\",\"condition\":null,\"action\":\"also have no client authentication at all\"}]",
+          "usage": {
+            "input_tokens": 1212,
+            "output_tokens": 832,
+            "total_tokens": 2044
+          }
+        },
+        {
+          "idx": 6,
+          "rfc_number": 9788,
+          "pn": "section-7.1-4",
+          "bucket": "normative_candidate",
+          "ok": true,
+          "errors": [],
+          "repairs": [],
+          "n_objects": 1,
+          "output": "[{\"quote\":\"An MUA rendering a message with Header Protection that contains any of these Header Fields in the Outer Header Section and that has reason to believe the message arrived through a mailing list MAY decide to render them to the user (explicitly or implicitly) even though they are not protected\",\"modality\":\"MAY\",\"actor\":\"An MUA rendering a message with Header Protection that contains any of these Header Fields in the Outer Header Section and that has reason to believe the message arrived through a mailing list\",\"condition\":null,\"action\":\"decide to render them to the user (explicitly or implicitly) even though they are not protected\"}]",
+          "usage": {
+            "input_tokens": 1220,
+            "output_tokens": 932,
+            "total_tokens": 2152
+          }
+        },
+        {
+          "idx": 7,
+          "rfc_number": 9580,
+          "pn": "section-4.2.1.4-3",
+          "bucket": "normative_candidate",
+          "ok": true,
+          "errors": [],
+          "repairs": [],
+          "n_objects": 1,
+          "output": "[{\"quote\":\"The last length header in the packet MUST NOT be a Partial Body Length header\",\"modality\":\"MUST NOT\",\"actor\":\"The last length header in the packet\",\"condition\":null,\"action\":\"be a Partial Body Length header\"}]",
+          "usage": {
+            "input_tokens": 1243,
+            "output_tokens": 215,
+            "total_tokens": 1458
+          }
+        },
+        {
+          "idx": 8,
+          "rfc_number": 9711,
+          "pn": "section-4.2.14-3",
+          "bucket": "normative_candidate",
+          "ok": true,
+          "errors": [],
+          "repairs": [],
+          "n_objects": 2,
+          "output": "[{\"quote\":\"This claim MAY contain more than one DLOA\",\"modality\":\"MAY\",\"actor\":\"This claim\",\"condition\":null,\"action\":\"contain more than one DLOA\"},{\"quote\":\"If multiple DLOAs are present, verifiers MUST NOT issue this claim unless the entity has received all of the certifications\",\"modality\":\"MUST NOT\",\"actor\":\"verifiers\",\"condition\":\"If multiple DLOAs are present\",\"action\":\"issue this claim unless the entity has received all of the certifications\"}]",
+          "usage": {
+            "input_tokens": 1197,
+            "output_tokens": 951,
+            "total_tokens": 2148
+          }
+        },
+        {
+          "idx": 9,
+          "rfc_number": 9625,
+          "pn": "section-5.2-3",
+          "bucket": "normative_candidate",
+          "ok": true,
+          "errors": [],
+          "repairs": [],
+          "n_objects": 1,
+          "output": "[{\"quote\":\"an OISM PE-R MUST originate, for each of its BDs, both an IMET route and an (C-*,C-*) S-PMSI A-D route\",\"modality\":\"MUST\",\"actor\":\"an OISM PE-R\",\"condition\":null,\"action\":\"originate, for each of its BDs, both an IMET route and an (C-*,C-*) S-PMSI A-D route\"}]",
+          "usage": {
+            "input_tokens": 1239,
+            "output_tokens": 823,
+            "total_tokens": 2062
+          }
+        },
+        {
+          "idx": 10,
+          "rfc_number": 10021,
+          "pn": "section-2.5.2.2-1",
+          "bucket": "normative_candidate",
+          "ok": true,
+          "errors": [],
+          "repairs": [],
+          "n_objects": 1,
+          "output": "[{\"quote\":\"implementations MUST abort if the y-coordinate of the peer endpoint's Ed448 public key is 1 or -1 (mod p)\",\"modality\":\"MUST\",\"actor\":\"implementations\",\"condition\":\"if the y-coordinate of the peer endpoint's Ed448 public key is 1 or -1 (mod p)\",\"action\":\"abort\"}]",
+          "usage": {
+            "input_tokens": 1291,
+            "output_tokens": 920,
+            "total_tokens": 2211
+          }
+        },
+        {
+          "idx": 11,
+          "rfc_number": 9051,
+          "pn": "section-6.3.9.1-2.4.2",
+          "bucket": "normative_candidate",
+          "ok": true,
+          "errors": [],
+          "repairs": [],
+          "n_objects": 1,
+          "output": "[{\"quote\":\"The \\\"\\\\Remote\\\" attribute MUST be accurately computed when the REMOTE option is specified\",\"modality\":\"MUST\",\"actor\":\"The \\\"\\\\Remote\\\" attribute\",\"condition\":\"when the REMOTE option is specified\",\"action\":\"be accurately computed\"}]",
+          "usage": {
+            "input_tokens": 1191,
+            "output_tokens": 688,
+            "total_tokens": 1879
+          }
+        },
+        {
+          "idx": 12,
+          "rfc_number": 9788,
+          "pn": "section-4.11-1",
+          "bucket": "normative_candidate",
+          "ok": true,
+          "errors": [],
+          "repairs": [],
+          "n_objects": 2,
+          "output": "[{\"quote\":\"it is NOT RECOMMENDED to generate these other schemes\",\"modality\":\"NOT RECOMMENDED\",\"actor\":null,\"condition\":null,\"action\":\"to generate these other schemes\"},{\"quote\":\"A conformant MUA MAY attempt to infer Header Protection when rendering an existing message that appears to use some other scheme not documented here\",\"modality\":\"MAY\",\"actor\":\"A conformant MUA\",\"condition\":\"when rendering an existing message that appears to use some other scheme not documented here\",\"action\":\"attempt to infer Header Protection\"}]",
+          "usage": {
+            "input_tokens": 1258,
+            "output_tokens": 1553,
+            "total_tokens": 2811
+          }
+        },
+        {
+          "idx": 13,
+          "rfc_number": 8995,
+          "pn": "section-4.3-13",
+          "bucket": "normative_candidate",
+          "ok": true,
+          "errors": [],
+          "repairs": [],
+          "n_objects": 1,
+          "output": "[{\"quote\":\"Registrars MUST support the ANI TLS Circuit Proxy and therefore BRSKI across HTTPS/TLS native across the ACP\",\"modality\":\"MUST\",\"actor\":\"Registrars\",\"condition\":null,\"action\":\"support the ANI TLS Circuit Proxy and therefore BRSKI across HTTPS/TLS native across the ACP\"}]",
+          "usage": {
+            "input_tokens": 1184,
+            "output_tokens": 229,
+            "total_tokens": 1413
+          }
+        },
+        {
+          "idx": 14,
+          "rfc_number": 9051,
+          "pn": "section-7.1-4.30.1",
+          "bucket": "lowercase_trap",
+          "ok": true,
+          "errors": [],
+          "repairs": [],
+          "n_objects": 0,
+          "output": "[]",
+          "usage": {
+            "input_tokens": 1186,
+            "output_tokens": 90,
+            "total_tokens": 1276
+          }
+        },
+        {
+          "idx": 15,
+          "rfc_number": 8995,
+          "pn": "section-11.6.2.1-4",
+          "bucket": "lowercase_trap",
+          "ok": true,
+          "errors": [],
+          "repairs": [],
+          "n_objects": 0,
+          "output": "[]",
+          "usage": {
+            "input_tokens": 1262,
+            "output_tokens": 187,
+            "total_tokens": 1449
+          }
+        },
+        {
+          "idx": 16,
+          "rfc_number": 10002,
+          "pn": "section-2.1-2.24.2.3.1",
+          "bucket": "lowercase_trap",
+          "ok": true,
+          "errors": [],
+          "repairs": [],
+          "n_objects": 0,
+          "output": "[]",
+          "usage": {
+            "input_tokens": 1179,
+            "output_tokens": 112,
+            "total_tokens": 1291
+          }
+        },
+        {
+          "idx": 17,
+          "rfc_number": 9810,
+          "pn": "section-4.4.2.3-3.2.1",
+          "bucket": "other_non_normative",
+          "ok": true,
+          "errors": [],
+          "repairs": [],
+          "n_objects": 0,
+          "output": "[]",
+          "usage": {
+            "input_tokens": 1192,
+            "output_tokens": 91,
+            "total_tokens": 1283
+          }
+        },
+        {
+          "idx": 18,
+          "rfc_number": 10002,
+          "pn": "section-6.1.2-6.2.1",
+          "bucket": "other_non_normative",
+          "ok": true,
+          "errors": [],
+          "repairs": [],
+          "n_objects": 0,
+          "output": "[]",
+          "usage": {
+            "input_tokens": 1197,
+            "output_tokens": 108,
+            "total_tokens": 1305
+          }
+        },
+        {
+          "idx": 19,
+          "rfc_number": 8994,
+          "pn": "section-6.11.2-1",
+          "bucket": "other_non_normative",
+          "ok": true,
+          "errors": [],
+          "repairs": [],
+          "n_objects": 0,
+          "output": "[]",
+          "usage": {
+            "input_tokens": 1172,
+            "output_tokens": 52,
+            "total_tokens": 1224
+          }
+        }
+      ]
+    }
+  },
+  "winner": "deepseek-v4.1-flash-1017"
+}

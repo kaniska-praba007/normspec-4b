@@ -1,0 +1,16 @@
+.env
+.env.*
+.venv/
+.vscode/
+__pycache__/
+data/raw_xml/
+data/raw/
+data/processed/train_raw_responses.jsonl
+data/processed/train_retry_responses.jsonl
+artifacts/
+artifacts/raw_checkpoint/
+artifacts/best-checkpoint.tgz
+artifacts/kaggle_phase5_bundle.zip
+*.tgz
+*.safetensors
+*.bin

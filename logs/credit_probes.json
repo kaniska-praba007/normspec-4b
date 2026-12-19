@@ -1,0 +1,44 @@
+[
+  {
+    "kind": "pilot_estimate",
+    "timestamp": "2026-12-19T06:44:40.527342+00:00",
+    "dataset_id": "e60d583c-b9a1-4504-af1e-29885a8336d2",
+    "n_rows": 20,
+    "estimate_only": true,
+    "request": {
+      "dataset_id": "e60d583c-b9a1-4504-af1e-29885a8336d2",
+      "column_mapping": {
+        "prompt": "prompt"
+      },
+      "recipe_specification": {
+        "recipes": {
+          "prompt_rephrase": false,
+          "deduplication": false,
+          "reasoning_traces": false
+        }
+      },
+      "brand_controls": {
+        "length": "minimal",
+        "blueprint": "<docs/BLUEPRINT.md, 4697 chars>"
+      },
+      "training_type": "instruction_dataset",
+      "estimate": true,
+      "job_specification": {
+        "idempotency_key": "normspec-pilot-estimate-1"
+      }
+    },
+    "response": {
+      "run_id": null,
+      "dataset_id": null,
+      "estimated_minutes": 11.0,
+      "estimated_credits_consumed": 1.0,
+      "estimate": true,
+      "blueprint": "# NormSpec Blueprint (teacher instructions)\n\nThis block is the ONLY labeling instruction given to the teacher. The span rules and 5 few-shot examples below are copied verbatim from \\docs/ANNOTATION_GUIDELINES.md\\.\n\n<!-- BEGIN SPAN RULES -->\n## Task\nGiven ONE paragraph of an IETF RFC (and its section title for context), extract every RFC 2119/8174\nnormative requirement that is expressed with an UPPERCASE keyword.\n\n## Output format\n- Output a raw JSON array ONLY. No markdown fences, no commentary, no keys other than those below.\n- If the paragraph has zero uppercase RFC 8174 normative requirements, output exactly `[]`.\n- Each array element is an object with exactly these keys, in this order: `quote`, `modality`, `actor`, `condition`, `action`.\n\n## Granularity\n- Emit ONE object per distinct normative clause. If one sentence contains two uppercase modalities, emit two objects.\n\n## Field rules\n1. `quote`: the shortest contiguous VERBATIM clause or sentence fragment that contains the uppercase keyword, its actor (if stated), and its action, and the condition when the condition is inside that same clause. Do not include the sentence-final period. For a compound sentence with a shared actor, the quote of the second clause runs from the shared actor through the second action.\n2. `modality`: the exact uppercase keyword, one of `MUST`, `MUST NOT`, `REQUIRED`, `SHALL`, `SHALL NOT`, `SHOULD`, `SHOULD NOT`, `RECOMMENDED`, `NOT RECOMMENDED`, `MAY`, `OPTIONAL`. Always prefer the two-word forms (`MUST NOT`, `SHALL NOT`, `SHOULD NOT`, `NOT RECOMMENDED`) over the single-word forms when the text contains them.\n3. `actor`: the verbatim subject noun phrase that performs the action (e.g. \"a client\", \"the server\"). Use `null` when the actor is omitted or the clause is passive (e.g. \"An error MUST be returned\" has `actor: null`).\n4. `condition`: the verbatim triggering clause or phrase (e.g. \"If the signature is invalid\", \"when using TLS 1.3\"). It may come from a different sentence of the same paragraph. Use `null` if the requirement is unconditional.\n5. `action`: the verbatim verb phrase that is required, forbidden or permitted. It starts IMMEDIATELY AFTER the modality keyword and must NOT contain the modality keyword. It ends before the sentence-final period.\n6. Every non-null `quote`, `actor`, `condition` and `action` must be an exact verbatim substring of the paragraph (whitespace differences ignored). Never paraphrase, correct, reorder or add words. `action` must be a substring of `quote`.\n\n## Abstain (`[]`) on\n- lowercase \"must\", \"should\", \"may\", \"required\", \"recommended\", \"optional\" and similar prose;\n- BCP 14 / RFC 2119 / RFC 8174 boilerplate (the \"key words ... are to be interpreted as described in BCP 14\" paragraph);\n- informative examples, definitions of terms, and descriptive prose with no uppercase keyword;\n- an uppercase keyword that is only being mentioned or quoted, not used to impose a requirement.\n\n## Few-shot examples\n\n### Example 1 \u2014 simple unconditional MUST\nParagraph:\nA server MUST send a SETTINGS frame at the start of a connection.\nOutput:\n[{\"quote\":\"A server MUST send a SETTINGS frame at the start of a connection\",\"modality\":\"MUST\",\"actor\":\"A server\",\"condition\":null,\"action\":\"send a SETTINGS frame at the start of a connection\"}]\n\n### Example 2 \u2014 MUST NOT with an If condition\nParagraph:\nIf the signature is invalid, the recipient MUST NOT process the message further.\nOutput:\n[{\"quote\":\"If the signature is invalid, the recipient MUST NOT process the message further\",\"modality\":\"MUST NOT\",\"actor\":\"the recipient\",\"condition\":\"If the signature is invalid\",\"action\":\"process the message further\"}]\n\n### Example 3 \u2014 passive voice, actor is null\nParagraph:\nWhen a request cannot be parsed, an error MUST be returned to the client.\nOutput:\n[{\"quote\":\"When a request cannot be parsed, an error MUST be returned to the client\",\"modality\":\"MUST\",\"actor\":null,\"condition\":\"When a request cannot be parsed\",\"action\":\"be returned to the client\"}]\n\n### Example 4 \u2014 compound sentence, two objects\nParagraph:\nAn endpoint MUST validate the token and SHOULD log any failure.\nOutput:\n[{\"quote\":\"An endpoint MUST validate the token\",\"modality\":\"MUST\",\"actor\":\"An endpoint\",\"condition\":null,\"action\":\"validate the token\"},{\"quote\":\"An endpoint MUST validate the token and SHOULD log any failure\",\"modality\":\"SHOULD\",\"actor\":\"An endpoint\",\"condition\":null,\"action\":\"log any failure\"}]\n\n### Example 5 \u2014 lowercase hard negative\nParagraph:\nA client may retry the request, and it should wait before doing so.\nOutput:\n[]\n<!-- END SPAN RULES -->\n\n## Final instruction\nRespond with the raw JSON array only for the paragraph provided. Never rewrite the paragraph.",
+      "multimodal_pricing_applied": false,
+      "credit_multiplier": null,
+      "estimatedMinutes": 11,
+      "estimatedCreditsConsumed": 1,
+      "multimodalPricingApplied": false
+    }
+  }
+]

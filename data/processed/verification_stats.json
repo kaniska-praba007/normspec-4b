@@ -1,0 +1,54 @@
+{
+  "timestamp": "2026-12-19T08:41:54.074610+00:00",
+  "model": "deepseek-v4.1-flash-1017",
+  "idempotency_key": "normspec-train-responses-deepseek-v4.1-flash-1017-v1",
+  "total_input_rows": 1556,
+  "pass1_passed": 1530,
+  "pass1_pass_rate_pct": 98.33,
+  "pass1_failed": 26,
+  "pass1_error_counts": {
+    "action does not start immediately after the modality keyword": 8,
+    "quote is not an exact substring of the paragraph": 7,
+    "invalid_json": 11,
+    "action is not an exact substring of the paragraph": 1
+  },
+  "pass2_retried": 26,
+  "pass2_recovered": 21,
+  "final_verified_rows": 1551,
+  "final_pass_rate_pct": 99.68,
+  "final_dropped_rows": 5,
+  "final_fail_error_counts": {
+    "invalid_json": 5
+  },
+  "fences_repaired": 0,
+  "deduped_objects": 1,
+  "empty_array_rows": 481,
+  "empty_array_pct": 31.01,
+  "verified_by_bucket": {
+    "normative_candidate": 1077,
+    "lowercase_trap": 278,
+    "other_non_normative": 196
+  },
+  "modality_counts": {
+    "MAY": 206,
+    "MUST": 683,
+    "MUST NOT": 195,
+    "NOT RECOMMENDED": 6,
+    "RECOMMENDED": 27,
+    "REQUIRED": 3,
+    "SHALL": 12,
+    "SHALL NOT": 5,
+    "SHOULD": 271,
+    "SHOULD NOT": 44
+  },
+  "total_extracted_clauses": 1452,
+  "tokens": {
+    "pass1_input": 1882715,
+    "pass1_output": 1213153,
+    "pass2_input": 35051,
+    "pass2_output": 90842,
+    "total_input": 1917766,
+    "total_output": 1303995,
+    "total": 3221761
+  }
+}

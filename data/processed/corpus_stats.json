@@ -1,0 +1,485 @@
+{
+  "seed": 42,
+  "per_rfc": [
+    {
+      "split": "train",
+      "rfc_number": 8994,
+      "title": "An Autonomic Control Plane (ACP)",
+      "family_id": 8994,
+      "family_size": 1,
+      "total_paragraphs": 609,
+      "sampled": 115,
+      "share_pct": 18.88,
+      "char_share_pct": 17.54,
+      "buckets_in_rfc": {
+        "other_non_normative": 351,
+        "lowercase_trap": 127,
+        "bcp14_boilerplate": 1,
+        "normative_candidate": 130
+      },
+      "buckets_sampled": {
+        "normative_candidate": 80,
+        "lowercase_trap": 21,
+        "other_non_normative": 14
+      },
+      "has_8174": true
+    },
+    {
+      "split": "train",
+      "rfc_number": 8995,
+      "title": "Bootstrapping Remote Secure Key Infrastructure (BRSKI)",
+      "family_id": 8995,
+      "family_size": 1,
+      "total_paragraphs": 461,
+      "sampled": 87,
+      "share_pct": 18.87,
+      "char_share_pct": 18.78,
+      "buckets_in_rfc": {
+        "other_non_normative": 266,
+        "normative_candidate": 150,
+        "bcp14_boilerplate": 1,
+        "lowercase_trap": 44
+      },
+      "buckets_sampled": {
+        "normative_candidate": 61,
+        "other_non_normative": 10,
+        "lowercase_trap": 16
+      },
+      "has_8174": true
+    },
+    {
+      "split": "train",
+      "rfc_number": 9051,
+      "title": "Internet Message Access Protocol (IMAP) - Version 4rev2",
+      "family_id": 317,
+      "family_size": 1127,
+      "total_paragraphs": 784,
+      "sampled": 133,
+      "share_pct": 16.96,
+      "char_share_pct": 19.31,
+      "buckets_in_rfc": {
+        "other_non_normative": 491,
+        "bcp14_boilerplate": 1,
+        "lowercase_trap": 46,
+        "normative_candidate": 246
+      },
+      "buckets_sampled": {
+        "normative_candidate": 91,
+        "other_non_normative": 18,
+        "lowercase_trap": 24
+      },
+      "has_8174": true
+    },
+    {
+      "split": "train",
+      "rfc_number": 9132,
+      "title": "Distributed Denial-of-Service Open Threat Signaling (DOTS) Signal Channel Specification",
+      "family_id": 8782,
+      "family_size": 2,
+      "total_paragraphs": 358,
+      "sampled": 64,
+      "share_pct": 17.88,
+      "char_share_pct": 19.36,
+      "buckets_in_rfc": {
+        "other_non_normative": 166,
+        "lowercase_trap": 69,
+        "bcp14_boilerplate": 1,
+        "normative_candidate": 122
+      },
+      "buckets_sampled": {
+        "normative_candidate": 46,
+        "other_non_normative": 8,
+        "lowercase_trap": 10
+      },
+      "has_8174": true
+    },
+    {
+      "split": "train",
+      "rfc_number": 9420,
+      "title": "The Messaging Layer Security (MLS) Protocol",
+      "family_id": 9420,
+      "family_size": 1,
+      "total_paragraphs": 535,
+      "sampled": 96,
+      "share_pct": 17.94,
+      "char_share_pct": 19.27,
+      "buckets_in_rfc": {
+        "other_non_normative": 364,
+        "bcp14_boilerplate": 1,
+        "normative_candidate": 108,
+        "lowercase_trap": 62
+      },
+      "buckets_sampled": {
+        "lowercase_trap": 14,
+        "normative_candidate": 70,
+        "other_non_normative": 12
+      },
+      "has_8174": true
+    },
+    {
+      "split": "train",
+      "rfc_number": 9483,
+      "title": "Lightweight Certificate Management Protocol (CMP) Profile",
+      "family_id": 9483,
+      "family_size": 1,
+      "total_paragraphs": 391,
+      "sampled": 74,
+      "share_pct": 18.93,
+      "char_share_pct": 18.96,
+      "buckets_in_rfc": {
+        "other_non_normative": 194,
+        "lowercase_trap": 69,
+        "bcp14_boilerplate": 1,
+        "normative_candidate": 127
+      },
+      "buckets_sampled": {
+        "normative_candidate": 52,
+        "lowercase_trap": 13,
+        "other_non_normative": 9
+      },
+      "has_8174": true
+    },
+    {
+      "split": "train",
+      "rfc_number": 9559,
+      "title": "Matroska Media Container Format Specification",
+      "family_id": 8794,
+      "family_size": 2,
+      "total_paragraphs": 514,
+      "sampled": 88,
+      "share_pct": 17.12,
+      "char_share_pct": 19.33,
+      "buckets_in_rfc": {
+        "other_non_normative": 336,
+        "bcp14_boilerplate": 1,
+        "normative_candidate": 148,
+        "lowercase_trap": 29
+      },
+      "buckets_sampled": {
+        "lowercase_trap": 15,
+        "normative_candidate": 62,
+        "other_non_normative": 11
+      },
+      "has_8174": true
+    },
+    {
+      "split": "train",
+      "rfc_number": 9580,
+      "title": "OpenPGP",
+      "family_id": 1991,
+      "family_size": 6,
+      "total_paragraphs": 1108,
+      "sampled": 184,
+      "share_pct": 16.61,
+      "char_share_pct": 19.49,
+      "buckets_in_rfc": {
+        "other_non_normative": 780,
+        "lowercase_trap": 95,
+        "bcp14_boilerplate": 1,
+        "normative_candidate": 232
+      },
+      "buckets_sampled": {
+        "normative_candidate": 126,
+        "other_non_normative": 24,
+        "lowercase_trap": 34
+      },
+      "has_8174": true
+    },
+    {
+      "split": "train",
+      "rfc_number": 9625,
+      "title": "EVPN Optimized Inter-Subnet Multicast (OISM) Forwarding",
+      "family_id": 9625,
+      "family_size": 1,
+      "total_paragraphs": 514,
+      "sampled": 95,
+      "share_pct": 18.48,
+      "char_share_pct": 19.41,
+      "buckets_in_rfc": {
+        "other_non_normative": 345,
+        "lowercase_trap": 69,
+        "bcp14_boilerplate": 1,
+        "normative_candidate": 99
+      },
+      "buckets_sampled": {
+        "normative_candidate": 67,
+        "lowercase_trap": 17,
+        "other_non_normative": 11
+      },
+      "has_8174": true
+    },
+    {
+      "split": "train",
+      "rfc_number": 9692,
+      "title": "RIFT: Routing in Fat Trees",
+      "family_id": 9692,
+      "family_size": 1,
+      "total_paragraphs": 452,
+      "sampled": 83,
+      "share_pct": 18.36,
+      "char_share_pct": 19.4,
+      "buckets_in_rfc": {
+        "lowercase_trap": 55,
+        "other_non_normative": 299,
+        "bcp14_boilerplate": 1,
+        "normative_candidate": 97
+      },
+      "buckets_sampled": {
+        "normative_candidate": 58,
+        "lowercase_trap": 15,
+        "other_non_normative": 10
+      },
+      "has_8174": true
+    },
+    {
+      "split": "train",
+      "rfc_number": 9711,
+      "title": "The Entity Attestation Token (EAT)",
+      "family_id": 9711,
+      "family_size": 1,
+      "total_paragraphs": 365,
+      "sampled": 66,
+      "share_pct": 18.08,
+      "char_share_pct": 18.93,
+      "buckets_in_rfc": {
+        "lowercase_trap": 110,
+        "other_non_normative": 180,
+        "bcp14_boilerplate": 1,
+        "normative_candidate": 74
+      },
+      "buckets_sampled": {
+        "normative_candidate": 46,
+        "lowercase_trap": 12,
+        "other_non_normative": 8
+      },
+      "has_8174": true
+    },
+    {
+      "split": "train",
+      "rfc_number": 9788,
+      "title": "Header Protection for Cryptographically Protected Email",
+      "family_id": 2633,
+      "family_size": 5,
+      "total_paragraphs": 561,
+      "sampled": 72,
+      "share_pct": 12.83,
+      "char_share_pct": 18.48,
+      "buckets_in_rfc": {
+        "other_non_normative": 422,
+        "lowercase_trap": 83,
+        "bcp14_boilerplate": 1,
+        "normative_candidate": 55
+      },
+      "buckets_sampled": {
+        "lowercase_trap": 13,
+        "normative_candidate": 50,
+        "other_non_normative": 9
+      },
+      "has_8174": true
+    },
+    {
+      "split": "train",
+      "rfc_number": 9810,
+      "title": "Internet X.509 Public Key Infrastructure -- Certificate Management Protocol (CMP)",
+      "family_id": 2510,
+      "family_size": 13,
+      "total_paragraphs": 509,
+      "sampled": 94,
+      "share_pct": 18.47,
+      "char_share_pct": 19.24,
+      "buckets_in_rfc": {
+        "other_non_normative": 262,
+        "lowercase_trap": 114,
+        "bcp14_boilerplate": 1,
+        "normative_candidate": 132
+      },
+      "buckets_sampled": {
+        "normative_candidate": 65,
+        "other_non_normative": 12,
+        "lowercase_trap": 17
+      },
+      "has_8174": true
+    },
+    {
+      "split": "train",
+      "rfc_number": 10002,
+      "title": "Certificate Management over CMS (CMC)",
+      "family_id": 2797,
+      "family_size": 8,
+      "total_paragraphs": 608,
+      "sampled": 95,
+      "share_pct": 15.62,
+      "char_share_pct": 19.17,
+      "buckets_in_rfc": {
+        "other_non_normative": 440,
+        "lowercase_trap": 70,
+        "bcp14_boilerplate": 1,
+        "normative_candidate": 97
+      },
+      "buckets_sampled": {
+        "lowercase_trap": 18,
+        "other_non_normative": 14,
+        "normative_candidate": 63
+      },
+      "has_8174": true
+    },
+    {
+      "split": "train",
+      "rfc_number": 10020,
+      "title": "Group Communication for the Constrained Application Protocol (CoAP)",
+      "family_id": 7252,
+      "family_size": 10,
+      "total_paragraphs": 448,
+      "sampled": 82,
+      "share_pct": 18.3,
+      "char_share_pct": 17.71,
+      "buckets_in_rfc": {
+        "lowercase_trap": 77,
+        "other_non_normative": 298,
+        "bcp14_boilerplate": 1,
+        "normative_candidate": 72
+      },
+      "buckets_sampled": {
+        "other_non_normative": 10,
+        "lowercase_trap": 15,
+        "normative_candidate": 57
+      },
+      "has_8174": true
+    },
+    {
+      "split": "train",
+      "rfc_number": 10021,
+      "title": "Group Object Security for Constrained RESTful Environments (Group OSCORE)",
+      "family_id": 10021,
+      "family_size": 1,
+      "total_paragraphs": 699,
+      "sampled": 128,
+      "share_pct": 18.31,
+      "char_share_pct": 19.38,
+      "buckets_in_rfc": {
+        "other_non_normative": 467,
+        "lowercase_trap": 63,
+        "bcp14_boilerplate": 1,
+        "normative_candidate": 168
+      },
+      "buckets_sampled": {
+        "normative_candidate": 88,
+        "lowercase_trap": 24,
+        "other_non_normative": 16
+      },
+      "has_8174": true
+    },
+    {
+      "split": "eval",
+      "rfc_number": 9110,
+      "title": "HTTP Semantics",
+      "family_id": 2068,
+      "family_size": 34,
+      "total_paragraphs": 1178,
+      "sampled": 33,
+      "share_pct": 2.8,
+      "char_share_pct": 3.11,
+      "buckets_in_rfc": {
+        "other_non_normative": 831,
+        "bcp14_boilerplate": 1,
+        "normative_candidate": 309,
+        "lowercase_trap": 37
+      },
+      "buckets_sampled": {
+        "normative_candidate": 21,
+        "lowercase_trap": 7,
+        "other_non_normative": 4,
+        "bcp14_boilerplate": 1
+      },
+      "has_8174": true
+    },
+    {
+      "split": "eval",
+      "rfc_number": 9000,
+      "title": "QUIC: A UDP-Based Multiplexed and Secure Transport",
+      "family_id": 9000,
+      "family_size": 1,
+      "total_paragraphs": 1132,
+      "sampled": 33,
+      "share_pct": 2.92,
+      "char_share_pct": 3.32,
+      "buckets_in_rfc": {
+        "other_non_normative": 741,
+        "bcp14_boilerplate": 1,
+        "lowercase_trap": 19,
+        "normative_candidate": 371
+      },
+      "buckets_sampled": {
+        "normative_candidate": 20,
+        "lowercase_trap": 7,
+        "other_non_normative": 5,
+        "bcp14_boilerplate": 1
+      },
+      "has_8174": true
+    },
+    {
+      "split": "eval",
+      "rfc_number": 9449,
+      "title": "OAuth 2.0 Demonstrating Proof of Possession (DPoP)",
+      "family_id": 9449,
+      "family_size": 1,
+      "total_paragraphs": 151,
+      "sampled": 25,
+      "share_pct": 16.56,
+      "char_share_pct": 16.59,
+      "buckets_in_rfc": {
+        "other_non_normative": 94,
+        "bcp14_boilerplate": 1,
+        "normative_candidate": 44,
+        "lowercase_trap": 12
+      },
+      "buckets_sampled": {
+        "normative_candidate": 15,
+        "lowercase_trap": 5,
+        "other_non_normative": 4,
+        "bcp14_boilerplate": 1
+      },
+      "has_8174": true
+    },
+    {
+      "split": "eval",
+      "rfc_number": 9421,
+      "title": "HTTP Message Signatures",
+      "family_id": 9421,
+      "family_size": 1,
+      "total_paragraphs": 424,
+      "sampled": 33,
+      "share_pct": 7.78,
+      "char_share_pct": 9.9,
+      "buckets_in_rfc": {
+        "lowercase_trap": 42,
+        "other_non_normative": 307,
+        "bcp14_boilerplate": 1,
+        "normative_candidate": 74
+      },
+      "buckets_sampled": {
+        "normative_candidate": 19,
+        "lowercase_trap": 8,
+        "other_non_normative": 5,
+        "bcp14_boilerplate": 1
+      },
+      "has_8174": true
+    }
+  ],
+  "train_rows": 1556,
+  "eval_rows": 120,
+  "boilerplate_sanity_rows": 4,
+  "train_bucket_counts": {
+    "normative_candidate": 1082,
+    "lowercase_trap": 278,
+    "other_non_normative": 196
+  },
+  "eval_bucket_counts": {
+    "normative_candidate": 75,
+    "lowercase_trap": 27,
+    "other_non_normative": 18
+  },
+  "sanity_bucket_counts": {
+    "bcp14_boilerplate": 4
+  }
+}
