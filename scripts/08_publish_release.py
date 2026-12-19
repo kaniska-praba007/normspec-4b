@@ -78,6 +78,7 @@ tags:
 
 This repository provides the **clean, key-remapped PEFT LoRA adapter** (`r=16, lora_alpha=32`) produced by **Adaption AutoScientist** Run `a8ec5bd9-16fb-4a8c-ad71-25d03dc71791` for extracting structured RFC 2119 / RFC 8174 normative requirements as strict verbatim JSON.
 
+- **Live Adaption Interface:** [`normspec-4b.adaptionlabs.app`](https://normspec-4b.adaptionlabs.app)
 - **Merged Standalone Weights:** [`pkaniska3000/normspec-4b`](https://huggingface.co/pkaniska3000/normspec-4b)
 - **Kaggle Model Mirror (Remapped LoRA):** [`kaniskapraba007/normspec-4b`](https://www.kaggle.com/models/kaniskapraba007/normspec-4b)
 - **Held-Out Evaluation Benchmark:** [`pkaniska3000/normspec-rfc-eval`](https://huggingface.co/datasets/pkaniska3000/normspec-rfc-eval)
@@ -228,7 +229,7 @@ def strip_yaml_frontmatter(md: str) -> str:
     return md
 
 
-def publish_to_kaggle() -> str:
+def publish_to_kaggle(metadata_only: bool = False) -> str:
     load_dotenv(ROOT / ".env")
     username = os.getenv("KAGGLE_USERNAME")
     key = os.getenv("KAGGLE_KEY")
@@ -284,15 +285,16 @@ def publish_to_kaggle() -> str:
             handle_mutate_call(lambda: api_client.models.model_api_client.create_model(cr))
             print(f"Created PUBLIC Kaggle Model {username}/{slug}")
 
-    # 2. Upload LoRA variation files under transformers/lora
-    handle = f"{username}/{slug}/transformers/lora"
-    print(f"Uploading {lora_dir} -> Kaggle Model {handle} ...")
-    kagglehub.model_upload(
-        handle=handle,
-        local_model_dir=str(lora_dir),
-        license_name="Apache 2.0",
-        version_notes="Phase 6 verified release: 256/256 remapped Qwen3.5 LoRA adapter + Model Card",
-    )
+    if not metadata_only:
+        # 2. Upload LoRA variation files under transformers/lora
+        handle = f"{username}/{slug}/transformers/lora"
+        print(f"Uploading {lora_dir} -> Kaggle Model {handle} ...")
+        kagglehub.model_upload(
+            handle=handle,
+            local_model_dir=str(lora_dir),
+            license_name="Apache 2.0",
+            version_notes="Phase 6 verified release: 256/256 remapped Qwen3.5 LoRA adapter + Model Card",
+        )
 
     # 3. Explicitly enforce PUBLIC visibility + full description via ApiUpdateModelRequest
     with build_kaggle_client() as api_client:
@@ -320,12 +322,16 @@ def main() -> None:
     ap.add_argument("--dry-run", action="store_true", help="Build release directories locally without pushing")
     ap.add_argument("--kaggle-only", action="store_true", help="Only build & push Kaggle Model")
     ap.add_argument("--hf-readme-only", action="store_true", help="Only update README.md files on HF")
+    ap.add_argument("--cards-only", action="store_true", help="Update Kaggle description + HF READMEs without re-uploading weights")
     args = ap.parse_args()
 
     build_release_dirs()
     if args.dry_run:
         return
-    if args.kaggle_only:
+    if args.cards_only:
+        publish_to_kaggle(metadata_only=True)
+        publish_to_hf()
+    elif args.kaggle_only:
         publish_to_kaggle()
     elif args.hf_readme_only:
         publish_to_hf()

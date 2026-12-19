@@ -24,6 +24,7 @@ tags:
 
 This repository provides the **clean, key-remapped PEFT LoRA adapter** (`r=16, lora_alpha=32`) produced by **Adaption AutoScientist** Run `a8ec5bd9-16fb-4a8c-ad71-25d03dc71791` for extracting structured RFC 2119 / RFC 8174 normative requirements as strict verbatim JSON.
 
+- **Live Adaption Interface:** [`normspec-4b.adaptionlabs.app`](https://normspec-4b.adaptionlabs.app)
 - **Merged Standalone Weights:** [`pkaniska3000/normspec-4b`](https://huggingface.co/pkaniska3000/normspec-4b)
 - **Kaggle Model Mirror (Remapped LoRA):** [`kaniskapraba007/normspec-4b`](https://www.kaggle.com/models/kaniskapraba007/normspec-4b)
 - **Held-Out Evaluation Benchmark:** [`pkaniska3000/normspec-rfc-eval`](https://huggingface.co/datasets/pkaniska3000/normspec-rfc-eval)
@@ -51,6 +52,7 @@ model = PeftModel.from_pretrained(base, lora_id).eval()
 
 **NormSpec-4B** is an Apache-2.0 4B language model (`Qwen/Qwen3.5-4B` LoRA fine-tuned via **Adaption AutoScientist**) for extracting structured **RFC 2119 / RFC 8174** normative requirements (`quote`, `modality`, `actor`, `condition`, `action`) as strict verbatim JSON arrays from IETF RFCXML v3 paragraphs—without grammar-constrained decoding.
 
+- **Live Adaption Interface:** [`normspec-4b.adaptionlabs.app`](https://normspec-4b.adaptionlabs.app)
 - **Merged Weights (Apache-2.0):** [`pkaniska3000/normspec-4b`](https://huggingface.co/pkaniska3000/normspec-4b)
 - **Remapped PEFT LoRA Adapter (HF):** [`pkaniska3000/normspec-4b-lora`](https://huggingface.co/pkaniska3000/normspec-4b-lora)
 - **Kaggle Model (Remapped LoRA, Apache-2.0):** [`kaniskapraba007/normspec-4b`](https://www.kaggle.com/models/kaniskapraba007/normspec-4b)

@@ -15,7 +15,7 @@ NormSpec-4B: Extractive RFC 2119/8174 Normative Requirement Extractor
 ## 2. HackCulture Form — Briefly describe your idea * (Required)
 
 ```text
-NormSpec-4B is an Apache-2.0 4B model (LoRA fine-tuned on Qwen/Qwen3.5-4B via Adaption AutoScientist) that extracts structured RFC 2119/8174 normative requirements (quote, modality, actor, condition, action) as strict verbatim JSON from IETF RFCXML v3 paragraphs without grammar-constrained decoding. Built with Adaption Blueprint, Responses API (deepseek-v4.1-flash-1017 teacher + deterministic span verifier: 1,551 verified rows, 31.0% hard negatives), Visualize (dataset d3150a05-16dd-4108-b9ae-559973af6347), and AutoScientist (Run a8ec5bd9-16fb-4a8c-ad71-25d03dc71791, 256/256 Qwen3.5 LoRA keys remapped, 20/20 merge parity) across 16 disjoint RFC 8651+ families (0 shared 8-grams with eval).
+NormSpec-4B is an Apache-2.0 4B model (LoRA fine-tuned on Qwen/Qwen3.5-4B via Adaption AutoScientist; live Adaption interface: https://normspec-4b.adaptionlabs.app) that extracts structured RFC 2119/8174 normative requirements (quote, modality, actor, condition, action) as strict verbatim JSON from IETF RFCXML v3 paragraphs without grammar-constrained decoding. Built with Adaption Blueprint, Responses API (deepseek-v4.1-flash-1017 teacher + deterministic span verifier: 1,551 verified rows, 31.0% hard negatives), Visualize (dataset d3150a05-16dd-4108-b9ae-559973af6347), and AutoScientist (Run a8ec5bd9-16fb-4a8c-ad71-25d03dc71791, 256/256 Qwen3.5 LoRA keys remapped, 20/20 merge parity) across 16 disjoint RFC 8651+ families (0 shared 8-grams with eval).
 
 On an LLM-annotated, human-audited (13 borderline rows) 120-paragraph held-out benchmark across 4 disjoint RFC families (RFC 9000, 9110, 9421, 9449; blind 15-row LLM-vs-LLM consistency check: kappa=1.00, 97.6% Span Strict F1), NormSpec-4B improved Span Strict F1 from 33.7 to 86.7 (+53.0, 95% paired bootstrap CI [+42.6, +63.6]), Clause F1 from 49.1 to 96.6 (+47.6, CI [+35.4, +61.5]), and raw JSON validity from 88.3% to 100.0% over stock Qwen/Qwen3.5-4B, with a 6.7% hard-negative false-positive rate (3/45 lowercase traps; 4/4 BCP 14 boilerplate accuracy). Against hosted qwen3.5-397b under a fixed 6,144-token output cap, NormSpec-4B eliminates thinking-budget exhaustion (100.0% vs. 87.5% valid JSON; +12.5 Span Strict F1 [+3.6, +21.1]), while 397B keeps 0.0% hard-negative FPR and matches on its 105 valid-JSON rows (86.7 Span Strict). Against a deterministic RFC 2119 regex floor, regex leads on keyword-driven Clause F1 (99.0 vs. 96.6, CI [-4.7, -0.5]) and 0.0% FPR, while NormSpec-4B matches overall Span Strict F1 (86.7 vs. 86.8, CI [-4.5, +4.1]) with directional gains on Active Actor (92.7 vs. 86.3) and Action (92.9 vs. 89.9) spans.
 ```
@@ -24,6 +24,7 @@ On an LLM-annotated, human-audited (13 borderline rows) 120-paragraph held-out b
 
 ## 3. Public Release Links (Verify HTTP 200 in Incognito Before Submitting)
 
+- **Live Adaption Interface:** https://normspec-4b.adaptionlabs.app
 - **Hugging Face Model (Merged Apache-2.0):** https://huggingface.co/pkaniska3000/normspec-4b
 - **Hugging Face LoRA Adapter (Remapped PEFT):** https://huggingface.co/pkaniska3000/normspec-4b-lora
 - **Hugging Face Eval Benchmark (TLP 5.0-safe):** https://huggingface.co/datasets/pkaniska3000/normspec-rfc-eval
@@ -49,7 +50,8 @@ Results on our 120-paragraph held-out eval set (LLM-annotated, human-audited on 
 • vs. Deterministic Regex Floor: Keyword regex rightly wins Clause F1 (99.0 vs. 96.6) and 0.0% FPR, while NormSpec-4B matches overall Span Strict F1 (86.7 vs. 86.8) with directional gains on Active Actor (92.7 vs. 86.3) and Action (92.9 vs. 89.9) boundaries—making a regex pre-filter + 4B extractor complementary.
 • Honest tradeoffs: Fine-tuning raised lowercase hard-negative FPR from 0.0% to 6.7% (3/45 traps, mostly lowercase "is required to"), and passive-voice `actor: null` accuracy is 52.4% (11/21).
 
-Open weights, remapped LoRA, Kaggle Model, and TLP 5.0-compliant eval set + scorer:
+Open weights, live Adaption interface, remapped LoRA, Kaggle Model, and TLP 5.0-compliant eval set + scorer:
+🔗 Live Adaption App: https://normspec-4b.adaptionlabs.app
 🔗 HF Model (Merged 4B): https://huggingface.co/pkaniska3000/normspec-4b
 🔗 HF LoRA Adapter: https://huggingface.co/pkaniska3000/normspec-4b-lora
 🔗 Kaggle Model: https://www.kaggle.com/models/kaniskapraba007/normspec-4b

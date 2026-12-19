@@ -22,6 +22,7 @@ size_categories:
 
 **NormSpec-RFC-Eval** is a 124-paragraph held-out evaluation benchmark (120 stratified evaluation paragraphs + 4 separate BCP 14 boilerplate sanity-check paragraphs) across 4 disjoint IETF Standards Track RFCXML v3 specifications (**RFC 9000** QUIC, **RFC 9110** HTTP Semantics, **RFC 9421** HTTP Message Signatures, and **RFC 9449** OAuth 2.0 DPoP) for evaluating strict extractive RFC 2119 / RFC 8174 requirement extraction.
 
+- **Live Adaption Interface:** [`normspec-4b.adaptionlabs.app`](https://normspec-4b.adaptionlabs.app)
 - **Merged 4B Model:** [`pkaniska3000/normspec-4b`](https://huggingface.co/pkaniska3000/normspec-4b)
 - **Remapped LoRA Adapter (HF):** [`pkaniska3000/normspec-4b-lora`](https://huggingface.co/pkaniska3000/normspec-4b-lora)
 - **Kaggle Model (Remapped LoRA):** [`kaniskapraba007/normspec-4b`](https://www.kaggle.com/models/kaniskapraba007/normspec-4b)

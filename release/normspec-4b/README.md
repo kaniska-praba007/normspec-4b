@@ -24,6 +24,7 @@ tags:
 
 **NormSpec-4B** is an Apache-2.0 4B language model (`Qwen/Qwen3.5-4B` LoRA fine-tuned via **Adaption AutoScientist**) for extracting structured **RFC 2119 / RFC 8174** normative requirements (`quote`, `modality`, `actor`, `condition`, `action`) as strict verbatim JSON arrays from IETF RFCXML v3 paragraphs—without grammar-constrained decoding.
 
+- **Live Adaption Interface:** [`normspec-4b.adaptionlabs.app`](https://normspec-4b.adaptionlabs.app)
 - **Merged Weights (Apache-2.0):** [`pkaniska3000/normspec-4b`](https://huggingface.co/pkaniska3000/normspec-4b)
 - **Remapped PEFT LoRA Adapter (HF):** [`pkaniska3000/normspec-4b-lora`](https://huggingface.co/pkaniska3000/normspec-4b-lora)
 - **Kaggle Model (Remapped LoRA, Apache-2.0):** [`kaniskapraba007/normspec-4b`](https://www.kaggle.com/models/kaniskapraba007/normspec-4b)
